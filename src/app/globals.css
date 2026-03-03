@@ -1,20 +1,59 @@
 @import "tailwindcss";
 
+@import '../css/style.css';
+
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Colors from your old project */
+  --color-primary: #3C50E0;
+  --color-secondary: #80CAEE;
+  --color-body: #64748B;
+  --color-bodydark: #AEB7C0;
+  --color-bodydark1: #DEE4EE;
+  --color-bodydark2: #8A99AF;
+  --color-stroke: #E2E8F0;
+  --color-graydark: #333A48;
+  --color-whiten: #F1F5F9;
+  --color-whiter: #F5F7FD;
+  --color-boxdark: #24303F;
+  --color-boxdark-2: #1A222C;
+  --color-strokedark: #2E3A47;
+  --color-success: #219653;
+  --color-danger: #D34053;
+  --color-warning: #FFA70B;
+  
+  /* Meta colors */
+  --color-meta-1: #DC3545;
+  --color-meta-2: #EFF2F7;
+  --color-meta-3: #10B981;
+  --color-meta-4: #313D4A;
+  --color-meta-5: #259AE6;
+  --color-meta-6: #FFBA00;
+  --color-meta-7: #FF6766;
+  --color-meta-8: #F0950C;
+  --color-meta-9: #E5E7EB;
+  --color-meta-10: #0FADCF;
+  
+  /* Fonts */
+  --font-satoshi: 'Satoshi', sans-serif;
+  
+  /* Spacing - Tailwind v4 handles most spacing automatically */
+  /* Add custom spacing as needed with --spacing-{name} */
+  
+  /* Custom breakpoints */
+  --breakpoint-2xsm: 375px;
+  --breakpoint-xsm: 425px;
+  --breakpoint-3xl: 2000px;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
+    --background: #1A222C;
     --foreground: #ededed;
   }
 }
@@ -22,5 +61,12 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-satoshi), Arial, Helvetica, sans-serif;
+}
+
+/* Your custom utility classes */
+@layer utilities {
+  .scrollbar-custom {
+    scrollbar-color: #4B5563 #1F2937;
+  }
 }
